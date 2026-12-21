@@ -1,0 +1,62 @@
+# Somnath Singh
+
+> Somnath Singh is an AI & Data Science student at IIT Jodhpur (IITJ) focused on building intelligent systems and data-driven solutions across IoT-based projects, applied machine learning, API development, and ethical cybersecurity practices, working at the intersection of hardware, software, and data.
+
+## Profile
+- Name: Somnath Singh
+- Role: AI & Data Science Student | IIT Jodhpur (IITJ)
+- Institution: IIT Jodhpur (IITJ)
+- Website: https://www.somnath.online/
+- LinkedIn: https://www.linkedin.com/in/somnath-singh-zeno2006/
+- GitHub: https://github.com/ZenoSom
+- Instagram: https://www.instagram.com/hackthesingh/
+- Email: singhsomnath2006@gmail.com
+
+## Pages & Sections
+- [Home](https://www.somnath.online/): Bio, role, and profile links
+- [Featured Projects](https://www.somnath.online/#projects): Web, Security, IoT, and AI projects
+- [Journey](https://www.somnath.online/#journey): Achievements, certifications, and experience
+- [Neural Network Visualization](https://www.somnath.online/#neural-section): Interactive 3D neural network visualization
+- [Tech News Stream](https://www.somnath.online/#tech-news): Technology and AI news stream
+- [Skills & Technologies](https://www.somnath.online/#skills): Core skills and tools
+- [Contact](https://www.somnath.online/#contact): Contact form
+- [Sitemap](https://www.somnath.online/sitemap.xml): XML sitemap
+
+## Projects
+- [FALCONS – SimVerse Simulation](https://falcons7.netlify.app/) (Web): Global Water Pollution Impact Simulator. Interactive 3D Digital Twin application designed to visualize and analyze the impact of human activity on global water resources.
+- [Resistor Pro -v1.9. -zeno](https://resistor-calculator-v1-9.vercel.app/) (Web): Resistor Pro is an advanced resistor color-code calculator designed to make electronics calculations fast and accurate. It features real-time color previews, forward and reverse calculation modes, and support for 4, 5, and 6-band resistors. With a clean interface and smart tools like favorites and export options, it simplifies resistor decoding for students and engineers alike.
+- [AtmoDash – Weather & AQI](https://atmodash-zeno-som.netlify.app) (Web): AtmoDash is a dynamic and modern web dashboard designed to provide real-time weather updates and air quality insights in a clean, visually engaging interface. It integrates live data through APIs to display key metrics such as temperature, humidity, wind speed, pressure, and AQI, helping users quickly understand environmental conditions. With its smooth design, responsive layout, and intuitive search functionality, AtmoDash transforms complex weather data into a simple and interactive user experience.
+- [PROJECT CIPHER: Enhanced clue ZENO](https://preeminent-zabaione-c0ba6e.netlify.app) (Security): (LOCKED)Enhanced Hacker ZENO is an interactive web-based cryptography challenge platform designed to teach encryption and decryption concepts through hands-on puzzles. It includes classical and modern ciphers like Caesar Cipher, RSA, and hash cracking, presented in a hacker-themed interface to make learning engaging and practical.
+- [Smart Waste IoT](https://github.com/ZenoSom/smart-waste-web--under-dev) (IoT): IoT-based smart waste monitoring system using sensors.
+- **AI Material Classifier** (AI): AI model to classify biodegradable vs non-biodegradable waste.
+- **Solar Intelligence Tracker** (IoT): Real-time LDR-based Arduino system with IoT control enabling 180°–360° sun-aligned rotation for optimal power output
+- **ESP muradar / jammer” + Blue Py / GSM** (Security): An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.
+- **NodeLink Console + SerialX** (Security): A unified web interface for serial communication and live data exchange with IoT modules.
+- **IntelliSafe Transport System(Smart Road System)** (IoT): A multidisciplinary safety system combining AI, Arduino, and IoT with automated bridge control and hydraulics-based railway mechanisms to reduce accident risks. 1st Prize-Winner
+- **ESP RF Vulnerability Analysis** (Security): An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.
+
+## Achievements
+- 🥇 Central Level Winner – Science & Mathematics Exhibition (2024): Achieved First Rank at the Central Level Science & Mathematics Exhibition conducted by the Directorate of Education, Delhi.Recognized for excellence in conceptual clarity, real-world application, and presentation skills through a science model at Science Centre Central.
+- 🥇 First Position – District Level Science & Mathematics Exhibition (Delhi) (2024): Secured First Position at the District Level in the Science & Mathematics Exhibition (Session 2023–2024) organized by the Directorate of Education, Government of NCT of Delhi at Science Centre . An innovative working model on Transport and Communication, demonstrating strong analytical thinking, problem-solving ability, and scientific innovation.
+- Delhi Rank 1 – Orange Global Olympiad (Astronomy) (2023): RSecured Rank 1 in Delhi in the Orange Global Olympiad (Astronomy).Recognized for exceptional performance, strong scientific aptitude, and advanced understanding of astronomy concepts among participants across Delhi.
+- Finalist – TechFrontier 2025 (IIIT Delhi) (2025): Finalist at TechFrontier 2025, an open innovation hackathon organized by IIIT Delhi, advancing from idea submission to final evaluation by presenting a scalable, technically sound, and impactful solution.
+- Technical Event Winner (2022): Won first prize in a college-level technical innovation event.
+
+## Certifications
+- ISA Summer Training Programme on Remote Sensing & GIS (2025): Successfully completed an online summer training programme conducted by the Indian Institute of Remote Sensing (IIRS), ISRO, focusing on fundamentals and applications of Remote Sensing and GIS technologies.
+- ISRO Online Summer School on Remote Sensing & GIS for Environmental Studies (2021): Completed an advanced online summer school by IIRS, ISRO highlighting the usefulness of Remote Sensing and GIS in environmental studies, resource monitoring, and sustainable development.
+- Composio x DevClub IIT Delhi Hackathon – Agents in Production (2025): Received a Certificate of Participation from the Indian Institute of Technology (IIT) Delhi for participating in the Composio x DevClub IITD x Chirality Labs ‘Agents in Production’ Hackathon, demonstrating problem-solving skills, dedication, and collaborative development.
+- AI, ML & Data Science Workshop  IIT Roorkee (2025): Participated in an intensive workshop focused on the core principles and practical applications of Artificial Intelligence, Machine Learning, and Data Science, conducted by industry experts from Ethical Edufabrica in association with Sangram ’25, the annual techno-management festival of IIT Roorkee.
+- Indian Space Academy – Department of Space Education इंडियन स्पेस अकादमी – अंतरिक्ष शिक्षा विभाग | रिमोट सेंसिंग एवं जीआईएस (2022): (GIS) training program conducted by the Indian Space Academy, Department of Space Education, during India Space Week.The program provided hands-on exposure to satellite data analysis, spatial mapping, and practical applications of geospatial technologies
+- IoT with Arduino (2022): Worked on sensors, microcontrollers, and real-time data collection.
+
+## Experience
+- Indian Space Academy (Intern) (2025): Intern — Indian Space Academy. Successfully completed an internship at the Indian Space Academy, where I developed a Land Use Land Cover (LULC) classification project for the Delhi NCR region using satellite imagery and geospatial analysis techniques, and fulfilled all project objectives within the stipulated time period.
+- PRP ENTERPRISES -(Technical Support Executive) (2025-Present): Currently responsible for managing and overseeing all technical operations, including computer systems, hardware maintenance, software installation, troubleshooting, and overall IT support to ensure smooth day-to-day business operations.
+- Technical Support (Under Authority) — India Post (2025-Present): Providing technical support for computer systems and hardware at India Post, including maintenance of PCs, peripheral devices, system setup, basic software support, and troubleshooting to ensure uninterrupted daily operations.
+- Visual Content Specialist (2022): Produced high-impact, cinematic video content featuring advanced motion transitions, timing-based visual storytelling, and stylized effects for gaming creators. Focused on delivering visually immersive edits with professional pacing, animation flow, and polished post-production quality.
+- Technical Team Member (2022): Assisted in organizing and managing college technical events.
+
+## Skills & Technologies
+- Skills: HTML, JavaScript, CSS, Linux, Cyber Security
+- Technologies: Python, Arduino, Terminal, git, raspberryPi, Visual Studio, vercel
