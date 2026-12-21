@@ -56,6 +56,13 @@ export default function Hero({ profile }) {
         email: "assets/icons/mail.png"
     };
 
+    const socialLabels = {
+        github: "GitHub",
+        linkedin: "LinkedIn",
+        instagram: "Instagram",
+        email: "Email"
+    };
+
     return (
         <header className="hero-wrap">
             <section
@@ -65,17 +72,33 @@ export default function Hero({ profile }) {
                 onMouseLeave={handleMouseLeave}
                 style={{ transformStyle: 'preserve-3d' }}
             >
-                <img id="profilePic" className="avatar" src={profile.profilePic || "assets/icons/profile.gif"} alt="profile" />
-                <h1 id="name" className="glitch" data-text={displayName} style={{ fontFamily: '"Share Tech Mono", monospace' }}>{displayName}</h1>
+                <img
+                    id="profilePic"
+                    className="avatar"
+                    src={profile.profilePic || "assets/icons/profile.webp"}
+                    alt="Somnath Singh's animated avatar featuring a stylized side-profile silhouette with spiky purple and black hair"
+                    width="120"
+                    height="120"
+                />
+                <h1
+                    id="name"
+                    className="glitch"
+                    data-text={displayName}
+                    style={{ fontFamily: '"Share Tech Mono", monospace' }}
+                >
+                    {displayName}
+                </h1>
                 <p id="title" className="subtitle">{profile.title}</p>
                 <p id="bio" className="bio">{profile.bio}</p>
 
                 <div id="socials" className="social-icons">
                     {["github", "linkedin", "instagram", "email"].map(k => {
                         if (profile.links && profile.links[k]) {
+                            const label = socialLabels[k] || k;
+                            const ariaLabel = k === "email" ? "Email Somnath Singh" : `Somnath Singh on ${label}`;
                             return (
-                                <a key={k} href={normalizeUrl(k, profile.links[k])} target="_blank" rel="noopener noreferrer">
-                                    <img src={socialMap[k] || "assets/icons/profile.png"} alt={k} />
+                                <a key={k} href={normalizeUrl(k, profile.links[k])} target="_blank" rel="noopener noreferrer" aria-label={ariaLabel}>
+                                    <img src={socialMap[k] || "assets/icons/profile.png"} alt={label} width="36" height="36" />
                                 </a>
                             );
                         }

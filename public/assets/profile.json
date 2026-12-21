@@ -1,11 +1,11 @@
 {
-  "name": "𝓢𝓸𝓶𝓷𝓪𝓽𝓱 𝓢𝓲𝓷𝓰𝓱",
+  "name": "Somnath Singh",
   "title": "AI & Data Science Student | IIT-J",
-  "bio": "Being an AI and Data Science student at 𝕀𝕀𝕋 𝕁 with a strong interest in building intelligent systems and data-driven solutions. My experience spans IoT-based projects, applied machine learning, API development, and ethical cybersecurity practices. I enjoy working at the intersection of hardware, software, and data, with a constant focus on learning, experimentation, and real-world problem solving.",
-  "profilePic": "assets/icons/profile.gif",
+  "bio": "Being an AI and Data Science student at IIT-J with a strong interest in building intelligent systems and data-driven solutions. My experience spans IoT-based projects, applied machine learning, API development, and ethical cybersecurity practices. I enjoy working at the intersection of hardware, software, and data, with a constant focus on learning, experimentation, and real-world problem solving.",
+  "profilePic": "assets/icons/profile.webp",
   "links": {
     "github": "https://github.com/ZenoSom",
-    "linkedin": "https://www.linkedin.com/in/somnath-singh-zeno2006",
+    "linkedin": "https://www.linkedin.com/in/somnath-singh-zeno2006/",
     "instagram": "https://www.instagram.com/hackthesingh/",
     "email": "mailto:singhsomnath2006@gmail.com?subject=Portfolio%20Contact"
   },
@@ -13,7 +13,7 @@
     {
       "title": "FALCONS – SimVerse Simulation",
       "description": "Global Water Pollution Impact Simulator. Interactive 3D Digital Twin application designed to visualize and analyze the impact of human activity on global water resources.",
-      "image": "assets/icons/falcons-simverse.png",
+      "image": "assets/icons/falcons-simverse.webp",
       "category": "Web",
       "link": "https://falcons7.netlify.app/",
       "featured": true
@@ -21,70 +21,70 @@
     {
       "title": "Resistor Pro -v1.9. -zeno",
       "description": "Resistor Pro is an advanced resistor color-code calculator designed to make electronics calculations fast and accurate. It features real-time color previews, forward and reverse calculation modes, and support for 4, 5, and 6-band resistors. With a clean interface and smart tools like favorites and export options, it simplifies resistor decoding for students and engineers alike.",
-      "image": "assets/icons/project-placeholder.png",
+      "image": "assets/icons/project-placeholder.webp",
       "category": "Web",
       "link": "https://resistor-calculator-v1-9.vercel.app/"
     },
     {
       "title": "AtmoDash – Weather & AQI",
       "description": "AtmoDash is a dynamic and modern web dashboard designed to provide real-time weather updates and air quality insights in a clean, visually engaging interface. It integrates live data through APIs to display key metrics such as temperature, humidity, wind speed, pressure, and AQI, helping users quickly understand environmental conditions. With its smooth design, responsive layout, and intuitive search functionality, AtmoDash transforms complex weather data into a simple and interactive user experience.",
-      "image": "assets/icons/atmodash.png",
+      "image": "assets/icons/atmodash.webp",
       "category": "Web",
       "link": "https://atmodash-zeno-som.netlify.app"
     },
     {
       "title": "PROJECT CIPHER: Enhanced clue ZENO",
       "description": "(LOCKED)Enhanced Hacker ZENO is an interactive web-based cryptography challenge platform designed to teach encryption and decryption concepts through hands-on puzzles. It includes classical and modern ciphers like Caesar Cipher, RSA, and hash cracking, presented in a hacker-themed interface to make learning engaging and practical.",
-      "image": "assets/icons/Screenshot 2025-12-20 at 3.07.49 PM.png",
+      "image": "assets/icons/Screenshot 2025-12-20 at 3.07.49 PM.webp",
       "category": "Security",
       "link": "https://preeminent-zabaione-c0ba6e.netlify.app"
     },
     {
       "title": "Smart Waste IoT",
       "description": "IoT-based smart waste monitoring system using sensors.",
-      "image": "assets/icons/smart-waste.png",
+      "image": "assets/icons/smart-waste.webp",
       "category": "IoT",
       "link": "https://github.com/ZenoSom/smart-waste-web--under-dev"
     },
     {
       "title": "AI Material Classifier",
       "description": "AI model to classify biodegradable vs non-biodegradable waste.",
-      "image": "assets/icons/Screenshot 2025-11-23 at 8.04.58 PM.png",
+      "image": "assets/icons/Screenshot 2025-11-23 at 8.04.58 PM.webp",
       "category": "AI",
       "link": ""
     },
     {
       "title": "Solar Intelligence Tracker",
       "description": "Real-time LDR-based Arduino system with IoT control enabling 180°–360° sun-aligned rotation for optimal power output",
-      "image": "assets/icons/Videoshot_20251219_171137.jpg",
+      "image": "assets/icons/Videoshot_20251219_171137.webp",
       "category": "IoT",
       "link": ""
     },
     {
       "title": "ESP muradar / jammer” + Blue Py / GSM",
       "description": "An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.",
-      "image": "assets/icons/IMG_20251219_170926.jpg",
+      "image": "assets/icons/IMG_20251219_170926.webp",
       "category": "Security",
       "link": ""
     },
     {
       "title": "NodeLink Console + SerialX",
       "description": "A unified web interface for serial communication and live data exchange with IoT modules.",
-      "image": "assets/icons/IMG_20251219_171044.jpg",
+      "image": "assets/icons/IMG_20251219_171044.webp",
       "category": "Security",
       "link": ""
     },
     {
       "title": "IntelliSafe Transport System(Smart Road System)",
       "description": "A multidisciplinary safety system combining AI, Arduino, and IoT with automated bridge control and hydraulics-based railway mechanisms to reduce accident risks. 1st Prize-Winner ",
-      "image": "assets/icons/IMG_20251219_170557.jpg",
+      "image": "assets/icons/IMG_20251219_170557.webp",
       "category": "IoT",
       "link": ""
     },
     {
       "title": "ESP RF Vulnerability Analysis",
       "description": "An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.",
-      "image": "assets/icons/1766151189703.jpg",
+      "image": "assets/icons/1766151189703.webp",
       "category": "Security",
       "link": ""
     }
@@ -232,6 +232,6 @@
   "music": {
     "src": "assets/track.mp3",
     "title": "In The Dark – Swae Lee ft. Jhene Aiko",
-    "cover": "assets/icons/cover.png"
+    "cover": "assets/icons/cover.webp"
   }
 }

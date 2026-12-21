@@ -1,10 +1,29 @@
-import { useState, useRef } from 'react';
+import { lazy, Suspense, useState, useRef, useEffect } from 'react';
 import gsap from 'gsap';
-import ContactBackground from './ContactBackground';
+
+const ContactBackground = lazy(() => import('./ContactBackground'));
 
 export default function Contact() {
     const [status, setStatus] = useState(null);
+    const [showBackground, setShowBackground] = useState(false);
     const cardRef = useRef(null);
+    const sectionRef = useRef(null);
+
+    useEffect(() => {
+        const el = sectionRef.current;
+        if (!el) return;
+        const observer = new IntersectionObserver(
+            (entries) => {
+                if (entries.some((entry) => entry.isIntersecting)) {
+                    setShowBackground(true);
+                    observer.disconnect();
+                }
+            },
+            { rootMargin: '200px' }
+        );
+        observer.observe(el);
+        return () => observer.disconnect();
+    }, []);
 
     const handleMouseMove = (e) => {
         const card = cardRef.current;
@@ -65,7 +84,7 @@ export default function Contact() {
     };
 
     return (
-        <section className="contact-section" id="contact">
+        <section className="contact-section" id="contact" ref={sectionRef}>
             <div className="main-container">
                 <div
                     className="card-container"
@@ -74,7 +93,11 @@ export default function Contact() {
                     onMouseLeave={handleMouseLeave}
                     style={{ transformStyle: 'preserve-3d' }} // Crucial for 3d effect
                 >
-                    <ContactBackground />
+                    {showBackground && (
+                        <Suspense fallback={null}>
+                            <ContactBackground />
+                        </Suspense>
+                    )}
                     <div className="inner-container">
 
                         <div className="glow-layer-1"></div>

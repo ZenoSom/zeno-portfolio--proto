@@ -6,7 +6,7 @@
  * Important: Uses CSS custom properties for theming, includes accessibility considerations, and supports dark theme by default.
  */
 
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@1,500&display=swap");
+/* IBM Plex Mono loaded via <link> in index.html to avoid render-blocking @import */
 
 :root {
   --accent: #c96bff;
@@ -3235,7 +3235,7 @@ label {
   margin-bottom: 8px;
 }
 
-.project-card-modern h4 {
+.project-card-modern h3 {
   font-size: 22px;
   color: #fff;
   margin: 0 0 12px 0;
@@ -3507,7 +3507,7 @@ label {
   .project-content {
     padding: 16px;
   }
-  .project-card-modern h4 {
+  .project-card-modern h3 {
     font-size: 18px;
     margin-bottom: 8px;
   }

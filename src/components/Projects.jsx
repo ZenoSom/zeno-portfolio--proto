@@ -64,15 +64,15 @@ export default function Projects({ projects = [] }) {
                 {displayedProjects.map((p, i) => (
                     <div key={i} className={`project-card-modern ${p.featured ? 'featured-project' : ''}`}>
                         <div className="project-image-wrapper">
-                            <img src={p.image} alt={p.title} loading="lazy" onError={(e) => e.target.src = "assets/icons/project-placeholder.png"} />
+                            <img src={p.image} alt={p.title} loading="lazy" decoding="async" onError={(e) => e.target.src = "assets/icons/project-placeholder.webp"} />
                             {p.featured && <div className="featured-badge">Featured Target</div>}
                         </div>
                         <div className="project-content">
                             <span className="project-category">{p.category}</span>
-                            <h4>{p.title}</h4>
+                            <h3>{p.title}</h3>
                             <p>{p.description}</p>
                             {p.link && (
-                                <a href={p.link} target="_blank" rel="noreferrer" className="project-link-btn">
+                                <a href={p.link} target="_blank" rel="noopener noreferrer" className="project-link-btn">
                                     Initiate Link <span className="arrow">↗</span>
                                 </a>
                             )}

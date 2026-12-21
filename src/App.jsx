@@ -1,24 +1,21 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import useProfile from './hooks/useProfile';
 
 import Snow from './components/Snow';
-import Cursor from './components/Cursor';
 import MusicPlayer from './components/MusicPlayer';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
 import Journey from './components/Journey';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
-import SakuraFooter from './components/SakuraFooter';
 import NeuralTechNews from './components/NeuralTechNews';
 import SpaceTeleportNav from './components/SpaceTeleportNav';
 
+const Cursor = lazy(() => import('./components/Cursor'));
 
 function App() {
     const { profile, loading } = useProfile();
-    const [contentVisible, setContentVisible] = useState(false);
-    const [isDesktopMode, setIsDesktopMode] = useState(window.innerWidth >= 768);
-    const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+    const [enableCursor, setEnableCursor] = useState(false);
 
     useEffect(() => {
         // Neural Network Intersection Observer
@@ -37,22 +34,10 @@ function App() {
     }, [loading]);
 
     useEffect(() => {
-        // Handle desktop mode viewport
-        const viewport = document.querySelector('meta[name=viewport]');
-        if (viewport) {
-            viewport.setAttribute('content', isDesktopMode ? 'width=1200' : 'width=device-width, initial-scale=1.0');
+        // Only load the heavy WebGL cursor bundle on devices with a fine pointer (mouse/trackpad)
+        if (typeof window !== 'undefined' && window.matchMedia('(pointer: fine)').matches) {
+            setEnableCursor(true);
         }
-    }, [isDesktopMode]);
-
-    useEffect(() => {
-        // Handle window resize for mobile detection (but keep desktop mode forced true)
-        const handleResize = () => {
-            const width = window.innerWidth;
-            setIsMobile(width < 768);
-            setIsDesktopMode(width >= 768); 
-        };
-        window.addEventListener('resize', handleResize);
-        return () => window.removeEventListener('resize', handleResize);
     }, []);
 
     useEffect(() => {
@@ -84,7 +69,11 @@ function App() {
         <>
             <SpaceTeleportNav />
             <Snow />
-            <Cursor />
+            {enableCursor && (
+                <Suspense fallback={null}>
+                    <Cursor />
+                </Suspense>
+            )}
 
             {profile && <MusicPlayer musicData={profile.music} />}
 
@@ -99,7 +88,13 @@ function App() {
                     <section className="neural-section" id="neural-section">
                         <h2 className="section-heading">Neural Network Visualization</h2>
                         <div className="neural-container">
-                            <iframe src="neural/index.html" frameBorder="0" allow="fullscreen"></iframe>
+                            <iframe
+                                src="neural/index.html"
+                                title="Interactive Neural Network Visualization"
+                                loading="lazy"
+                                frameBorder="0"
+                                allow="fullscreen"
+                            ></iframe>
                         </div>
                     </section>
 

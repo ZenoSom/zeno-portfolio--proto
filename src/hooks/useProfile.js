@@ -7,7 +7,7 @@ export default function useProfile() {
     useEffect(() => {
         async function fetchProfile() {
             try {
-                const res = await fetch("/assets/profile.json", { cache: "no-store" });
+                const res = await fetch("/assets/profile.json");
                 if (!res.ok) throw new Error("profile.json not found");
                 const data = await res.json();
                 setProfile(data);

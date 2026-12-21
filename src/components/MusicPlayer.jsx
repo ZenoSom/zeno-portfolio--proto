@@ -8,7 +8,7 @@ export default function MusicPlayer({ musicData }) {
     const defaultMusic = {
         src: "assets/track.mp3",
         title: "Track",
-        cover: "assets/icons/cover.png"
+        cover: "assets/icons/cover.webp"
     };
 
     const music = musicData || defaultMusic;
@@ -78,9 +78,10 @@ export default function MusicPlayer({ musicData }) {
             <button
                 id="musicToggle"
                 className="music-toggle"
+                aria-label="Toggle music player"
                 onClick={() => setIsVisible(!isVisible)}
             >
-                <img src="assets/icons/music-icon.png" alt="music" />
+                <img src="assets/icons/music-icon.png" alt="Music player" loading="lazy" decoding="async" />
             </button>
 
             <div
@@ -88,12 +89,12 @@ export default function MusicPlayer({ musicData }) {
                 className="music-bar"
                 style={{ display: isVisible ? 'flex' : 'none' }}
             >
-                <img id="musicCover" className="music-cover" src={music.cover || "assets/icons/cover.png"} alt="Cover" />
+                <img id="musicCover" className="music-cover" src={music.cover || "assets/icons/cover.webp"} alt="Album cover" loading="lazy" decoding="async" />
                 <div className="music-meta">
                     <div id="trackName" className="track-name">{music.title || "Track"}</div>
-                    <a id="trackExternal" className="track-ext" href={music.src || "#"} target="_blank" rel="noreferrer">↗</a>
+                    <a id="trackExternal" className="track-ext" href={music.src || "#"} target="_blank" rel="noopener noreferrer" aria-label="Open audio track">↗</a>
                 </div>
-                <button id="playPause" className="music-btn" onClick={togglePlay}>
+                <button id="playPause" className="music-btn" aria-label={isPlaying ? "Pause music" : "Play music"} onClick={togglePlay}>
                     {isPlaying ? "⏸" : "▶"}
                 </button>
                 <div className="volume-wrap">
@@ -104,10 +105,11 @@ export default function MusicPlayer({ musicData }) {
                         max="1"
                         step="0.01"
                         defaultValue="0.3"
+                        aria-label="Music volume"
                         onInput={handleVolume}
                     />
                 </div>
-                <button id="closeMusic" className="music-close" onClick={() => setIsVisible(false)}>✕</button>
+                <button id="closeMusic" className="music-close" aria-label="Close music player" onClick={() => setIsVisible(false)}>✕</button>
             </div>
         </>
     );
