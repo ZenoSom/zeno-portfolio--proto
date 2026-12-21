@@ -4,6 +4,7 @@
 
 ## Profile
 - Name: Somnath Singh
+- Handle / GitHub Username: ZenoSom
 - Role: AI & Data Science Student | IIT Jodhpur (IITJ)
 - Institution: IIT Jodhpur (IITJ)
 - Website: https://www.somnath.online/
@@ -30,15 +31,15 @@
 - [Smart Waste IoT](https://github.com/ZenoSom/smart-waste-web--under-dev) (IoT): IoT-based smart waste monitoring system using sensors.
 - **AI Material Classifier** (AI): AI model to classify biodegradable vs non-biodegradable waste.
 - **Solar Intelligence Tracker** (IoT): Real-time LDR-based Arduino system with IoT control enabling 180°–360° sun-aligned rotation for optimal power output
-- **ESP muradar / jammer” + Blue Py / GSM** (Security): An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.
+- **ESP muradar / jammer” + Blue Py / GSM** (Security): An academic ESP-based study on wireless interference concepts that cannot be publicly documented due to potential misuse and regulatory constraints.
 - **NodeLink Console + SerialX** (Security): A unified web interface for serial communication and live data exchange with IoT modules.
 - **IntelliSafe Transport System(Smart Road System)** (IoT): A multidisciplinary safety system combining AI, Arduino, and IoT with automated bridge control and hydraulics-based railway mechanisms to reduce accident risks. 1st Prize-Winner
-- **ESP RF Vulnerability Analysis** (Security): An academic ESP-based study on wireless interference concepts, oncepts that cannot be publicly documented due to potential misuse and regulatory constraints.
+- **ESP RF Vulnerability Analysis** (Security): An academic ESP-based study on wireless interference concepts that cannot be publicly documented due to potential misuse and regulatory constraints.
 
 ## Achievements
-- 🥇 Central Level Winner – Science & Mathematics Exhibition (2024): Achieved First Rank at the Central Level Science & Mathematics Exhibition conducted by the Directorate of Education, Delhi.Recognized for excellence in conceptual clarity, real-world application, and presentation skills through a science model at Science Centre Central.
-- 🥇 First Position – District Level Science & Mathematics Exhibition (Delhi) (2024): Secured First Position at the District Level in the Science & Mathematics Exhibition (Session 2023–2024) organized by the Directorate of Education, Government of NCT of Delhi at Science Centre . An innovative working model on Transport and Communication, demonstrating strong analytical thinking, problem-solving ability, and scientific innovation.
-- Delhi Rank 1 – Orange Global Olympiad (Astronomy) (2023): RSecured Rank 1 in Delhi in the Orange Global Olympiad (Astronomy).Recognized for exceptional performance, strong scientific aptitude, and advanced understanding of astronomy concepts among participants across Delhi.
+- 🥇 Central Level Winner – Science & Mathematics Exhibition (2024): Achieved First Rank at the Central Level Science & Mathematics Exhibition conducted by the Directorate of Education, Delhi. Recognized for excellence in conceptual clarity, real-world application, and presentation skills through a science model at Science Centre Central.
+- 🥇 First Position – District Level Science & Mathematics Exhibition (Delhi) (2024): Secured First Position at the District Level in the Science & Mathematics Exhibition (Session 2023–2024) organized by the Directorate of Education, Government of NCT of Delhi at Science Centre. An innovative working model on Transport and Communication, demonstrating strong analytical thinking, problem-solving ability, and scientific innovation.
+- Delhi Rank 1 – Orange Global Olympiad (Astronomy) (2023): Secured Rank 1 in Delhi in the Orange Global Olympiad (Astronomy). Recognized for exceptional performance, strong scientific aptitude, and advanced understanding of astronomy concepts among participants across Delhi.
 - Finalist – TechFrontier 2025 (IIIT Delhi) (2025): Finalist at TechFrontier 2025, an open innovation hackathon organized by IIIT Delhi, advancing from idea submission to final evaluation by presenting a scalable, technically sound, and impactful solution.
 - Technical Event Winner (2022): Won first prize in a college-level technical innovation event.
 
@@ -46,8 +47,8 @@
 - ISA Summer Training Programme on Remote Sensing & GIS (2025): Successfully completed an online summer training programme conducted by the Indian Institute of Remote Sensing (IIRS), ISRO, focusing on fundamentals and applications of Remote Sensing and GIS technologies.
 - ISRO Online Summer School on Remote Sensing & GIS for Environmental Studies (2021): Completed an advanced online summer school by IIRS, ISRO highlighting the usefulness of Remote Sensing and GIS in environmental studies, resource monitoring, and sustainable development.
 - Composio x DevClub IIT Delhi Hackathon – Agents in Production (2025): Received a Certificate of Participation from the Indian Institute of Technology (IIT) Delhi for participating in the Composio x DevClub IITD x Chirality Labs ‘Agents in Production’ Hackathon, demonstrating problem-solving skills, dedication, and collaborative development.
-- AI, ML & Data Science Workshop  IIT Roorkee (2025): Participated in an intensive workshop focused on the core principles and practical applications of Artificial Intelligence, Machine Learning, and Data Science, conducted by industry experts from Ethical Edufabrica in association with Sangram ’25, the annual techno-management festival of IIT Roorkee.
-- Indian Space Academy – Department of Space Education इंडियन स्पेस अकादमी – अंतरिक्ष शिक्षा विभाग | रिमोट सेंसिंग एवं जीआईएस (2022): (GIS) training program conducted by the Indian Space Academy, Department of Space Education, during India Space Week.The program provided hands-on exposure to satellite data analysis, spatial mapping, and practical applications of geospatial technologies
+- AI, ML & Data Science Workshop IIT Roorkee (2025): Participated in an intensive workshop focused on the core principles and practical applications of Artificial Intelligence, Machine Learning, and Data Science, conducted by industry experts from Ethical Edufabrica in association with Sangram ’25, the annual techno-management festival of IIT Roorkee.
+- Indian Space Academy – Department of Space Education इंडियन स्पेस अकादमी – अंतरिक्ष शिक्षा विभाग | रिमोट सेंसिंग एवं जीआईएस (2022): (GIS) training program conducted by the Indian Space Academy, Department of Space Education, during India Space Week. The program provided hands-on exposure to satellite data analysis, spatial mapping, and practical applications of geospatial technologies
 - IoT with Arduino (2022): Worked on sensors, microcontrollers, and real-time data collection.
 
 ## Experience
@@ -59,4 +60,4 @@
 
 ## Skills & Technologies
 - Skills: HTML, JavaScript, CSS, Linux, Cyber Security
-- Technologies: Python, Arduino, Terminal, git, raspberryPi, Visual Studio, vercel
+- Technologies: Python, Arduino, Terminal, Git, Raspberry Pi, Visual Studio, Vercel

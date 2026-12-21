@@ -1,0 +1,16 @@
+{
+  "name": "Somnath Singh | AI & Data Science, IIT Jodhpur (IITJ)",
+  "short_name": "Somnath Singh",
+  "description": "Portfolio of Somnath Singh, AI & Data Science student at IIT Jodhpur (IITJ).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "400x225",
+      "type": "image/png"
+    }
+  ]
+}
